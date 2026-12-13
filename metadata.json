@@ -1,0 +1,6 @@
+{
+  "name": "KinoReel Video Studio",
+  "description": "Animate photos and direct cinematic 9:16 and 16:9 videos with natural lip-synced dialogue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
